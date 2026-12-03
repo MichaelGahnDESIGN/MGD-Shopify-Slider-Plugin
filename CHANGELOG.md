@@ -1,5 +1,9 @@
 # Änderungen
 
+## Unveröffentlicht
+
+- Rahmenfarbe des Sliders ist jetzt neutrales Grau (passt zu Schwarz/Weiß/Rot).
+
 ## [2.1.1] - 2026-11-25
 
 - Einheitliche Version 2.1.1, kein Baukasten bei Shopify.
