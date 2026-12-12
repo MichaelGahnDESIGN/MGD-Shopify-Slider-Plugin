@@ -1,8 +1,10 @@
 # Änderungen
 
-## Unveröffentlicht
+## [2.1.2] - 2026-12-12
 
 - Rahmenfarbe des Sliders ist jetzt neutrales Grau (passt zu Schwarz/Weiß/Rot).
+- Neuer roter Nutzungshinweis mit Support-Hinweis, Impressum aufgeräumt.
+- Sauberes Release, sonst keine Änderung. Der Baukasten (Kit 1.23.0) gilt nur für WordPress.
 
 ## [2.1.1] - 2026-11-25
 
