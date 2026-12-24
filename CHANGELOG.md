@@ -1,5 +1,10 @@
 # Änderungen
 
+## [2.1.3] - 2026-12-24
+
+- Neu: Lizenzhinweis nach dem MGD-Lizenzvertrag (Datei `LICENSE`, Verweis im README). Das Produkt bleibt proprietär, kostenlose Nutzung bleibt möglich.
+- Am Slider selbst ändert sich nichts. Der Baukasten gilt nur für WordPress, Shopware und JTL.
+
 ## [2.1.2] - 2026-12-12
 
 - Rahmenfarbe des Sliders ist jetzt neutrales Grau (passt zu Schwarz/Weiß/Rot).
