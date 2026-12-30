@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.1.4] - 2026-12-30
+
+- Lizenz- und Hinweisdateien auf den Stand vom 30.12.2026 gebracht. An den Funktionen ändert sich nichts.
+
 ## [2.1.3] - 2026-12-24
 
 - Neu: Lizenzhinweis nach dem MGD-Lizenzvertrag (Datei `LICENSE`, Verweis im README). Das Produkt bleibt proprietär, kostenlose Nutzung bleibt möglich.
